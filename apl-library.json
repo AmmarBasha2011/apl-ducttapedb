@@ -1,20 +1,20 @@
 {
-  "name": "ducttapedb",
-  "package": "ducttapedb",
-  "version": "1.0.0",
-  "title": "مكتبة ducttapedb — مكتبة ducttapedb للغة APL للغة APL",
-  "description": "مكتبة ducttapedb للغة APL. كلمات عربية للغة APL تلف حزمة ducttapedb.",
-  "entry": "ducttapedb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ducttapedb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ducttapedb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ducttapedb"
+ "name": "ducttapedb",
+ "package": "ducttapedb",
+ "version": "1.0.0",
+ "title": "مكتبة ducttapedb للغة APL",
+ "description": "مكتبة ducttapedb للغة APL. كلمات عربية للغة APL تلف حزمة ducttapedb.",
+ "entry": "ducttapedb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ducttapedb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ducttapedb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ducttapedb"
 }
