@@ -3,7 +3,7 @@
  "package": "ducttapedb",
  "version": "1.0.0",
  "title": "مكتبة ducttapedb للغة APL",
- "description": "مكتبة ducttapedb للغة APL. كلمات عربية للغة APL تلف حزمة ducttapedb.",
+ "description": "تخزين نماذج pydantic وإدارتها بأسماء عربية: الحفظ التلقائي وبيانات التحديث الجزئي.",
  "entry": "ducttapedb_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
