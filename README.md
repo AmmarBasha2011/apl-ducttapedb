@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ducttapedb للغة APL
 
 مكتبة ducttapedb للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ducttapedb`.
